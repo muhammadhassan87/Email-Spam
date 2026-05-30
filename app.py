@@ -1,12 +1,11 @@
+import streamlit as st
+import pickle
 import re
 import string
 from pathlib import Path
-
-import streamlit as st
 import nltk
 from nltk.corpus import stopwords
 from nltk.stem.porter import PorterStemmer
-import pickle
 
 # ------------------ PAGE CONFIG ------------------
 st.set_page_config(page_title="Email Spam Detection System", page_icon="📧", layout="centered")
